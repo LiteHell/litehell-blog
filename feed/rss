@@ -4,7 +4,7 @@
         <title>LiteHell의 블로그</title>
         <link>https://blog.litehell.info</link>
         <description>LiteHell의 개인블로그입니다. 프로그래밍이나 제 개인적인 일상에 관련된 글들이 올라옵니다.</description>
-        <lastBuildDate>Sun, 22 Nov 2026 15:38:48 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 13:16:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ko</language>
@@ -14,6 +14,42 @@
             <link>https://blog.litehell.info</link>
         </image>
         <copyright>All rights reserved 2020 ~ 2025 © Yeonjin Shin</copyright>
+        <item>
+            <title><![CDATA[2026년의 회고]]></title>
+            <link>https://blog.litehell.info/post/retrospective_of_2026</link>
+            <guid>retrospective_of_2026</guid>
+            <pubDate>Thu, 31 Dec 2026 13:16:39 GMT</pubDate>
+            <description><![CDATA[AI는 전기양의 꿈을 꾸는가?]]></description>
+            <content:encoded><![CDATA[<h1>AI와 개발자</h1>
+<p>AI의 발전은 참으로 예측불가능하다. AI한테 그림그리라 하면 이상하게 그리던게 엊그제같은데, 요즘 AI가 그린 그림은 자세히 안보면 분간하기 어렵다.</p>
+<p><img src="./old_ai_image.jpg" alt="AI 이미지 생성의 과거/현재 비교"></p>
+<p>그러나 위보다 더 와닿는 변화가 있다. 더이상 손으로 코드를 직접 치지 않게 됐다는 것이다. 이제는 AI가 거의 모든 코드를 작성하고 있다.</p>
+<p>다만 AI가 항상 나이스하게 코드를 쳐주진 않는다. 라이브 서비스는 필히 레거시 코드가 있다. AI는 이런 레거시 코드에 취약하다. 레거시 코드에 나쁜 물이 들어 안티 패턴을 생성하거나, 혹은 이해를 잘 못하기 때문이다. 그래서 이런 점을 개선하기 위해 하네스가 도입되는 등 다들 수많은 노력을 했다. 또한 코드를 AI로 작성하다보니, 퀼리티 문제가 자주 지적됐다. 그래서 코드를 AI로 작성하되, 코드에 대해 반드시 이해해야 한다는 공감대가 형성됐다. 그래서 최근 피어 코드 리뷰가 부활했다. 코드 리뷰가 원래 있었으나 AI로 대체하면서 사라졌었는데, 가장 중요한 프로덕트에 한하여 피어 코드 리뷰를 재개했다.</p>
+<p>그리고 확실히 AI 덕분에 개발외 잡무가 쉬워졌다. 예전에는 로그 조회나 문의 (예시: 이거 왜 안돼요?)가 들어오면 직접 로그 조회하고 코드를 봐야했었는데, 요즘은 그냥 AI에게 맡기고 답변을 보고 있다. 개발보다 잡무가 은근 시간을 많이 잡아먹었는데, 확실히 AI가 큰 도움이 되고 있다.</p>
+<h2>구조적 접근</h2>
+<p>내가 확실히 느낀 것은, 지금 다니는 회사는 문제를 프로세스적 관점으로 접근하는 경향이 강하다. 가령 어떠한 문제가 생기면, 새로운 프로세스를 도입하여 예방하려 하는 경향이 있다. 이 관점은 장단이 있다. 절차적/구조적으로 문제를 예방할 수 있다는 장점이 있지만, 그만큼 회사 업무 프로세스가 경직되고 복잡해진다는 단점이 있다. 실행-피드백 루프가 중요한 스타트업에서 취할 수 있는 접근은 확실히 아니고, 오퍼레이션이 중요한 대기업에서 취할 수 있는 관점이라고 본다.</p>
+<p>확실히 구조적 접근이 좋은 접근이긴 하다만, 개인적으로 너무 경직되고 피로해지는 감이 없잖아 있어 가끔 약간 아쉬울 때도 있다. 그러나 프로세스 덕분에 개인이 온전히 책임을 뒤집어쓸 일은 없어서 좋다. <sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup></p>
+<h2>앞으로는</h2>
+<p>AI가 완전히 발달하여 인조인간이 된다면 모를까, 그 전까지 개발자라는 직업이 사라질 것 같진 않다. 개발자는 큰 회사에서 퀼리티를 책임지는 역할로 계속 남아있을 것이다. 레거시 코드가 너무 많고 복잡하게 얽혀있는 곳에서도 인간 개발자는 계속 필요하리라.</p>
+<p>그러나 작은 회사에서는 개발자를 뽑지 않아도 된다. 어처피 스타트업은 실행-피드백 루프를 빠르게 돌리는 게 중요한데, 굳이 개발자 뽑아서 인건비 내느니 그냥 대표가 직접 AI 돌려도 시장반응 보는 덴 매우 충분하겠다고 생각한다. 퀼리티가 중요해지는 때가 오면 그때 개발자를 뽑으면 되니까...</p>
+<p>또한 설령 개발자가 필요한 회사일지라도 신입이 들어가기는 당분간 매우 힘들 것이다. 안그래도 경기 안 좋은데 AI 있으면 생산성이 미친듯이 올라가기 때문에, 오랫동안 추운 겨울이 되지 않을까...라고 생각한다.</p>
+<h1>취미</h1>
+<p>최근 다니던 미술학원을 마무리했다. 회화와 수채화를 배웠다. 디지털 드로잉이랑 직접적 관계는 없으면서도 기본기는 결국 통한다는 걸 느꼈다. 미술 학원을 끝낸 뒤 요즘은 취미로 노래를 배우고 있다. 순수하게 재미가 있어서 좋다.</p>
+<p>서코나 일러페스 같은데 부스도 내보고 싶은데, 아무래도 겸직인지라 당분간은 어려울 것 같다. 항상 아쉽다.</p>
+<h2>헌혈</h2>
+<p>올해 헌혈 은장을 받았다. 기분이 좋다. 이제 20번만 더 하면 금장 받을 수 있으니 도전해보려 한다.</p>
+<h1>끝맺음</h1>
+<p>내년에는 모두가 행복했으면 좋겠다. 끝</p>
+<hr>
+<section data-footnotes class="footnotes"><h1 class="sr-only" id="footnote-label">주석</h1>
+<ol>
+<li id="user-content-fn-1">
+<p>사실 굳이 프로세스가 없더라도 인시던트에 관대한 사내 문화를 형성하는 방법도 있지만, 이에 대해선 논하지 않겠다. 다른 회사가 어떻게 돌아가는 지는 사실 잘 몰라서 함부로 말을 얹고 싶지 않다. <a href="#user-content-fnref-1" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section>]]></content:encoded>
+            <enclosure url="https://blog.litehell.info/old_ai_image.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[주절주절 (2026/11/23)]]></title>
             <link>https://blog.litehell.info/post/thoughts_on_2026_11_23</link>
